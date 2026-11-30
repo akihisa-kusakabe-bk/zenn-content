@@ -81,7 +81,7 @@ flowchart TB
 ### 世の中の動き
 
 - 2024年12月、MicrosoftのCEOのSatya Nadellaさんが、ポッドキャストで「AIエージェントの時代に、業務アプリケーションという考え方は崩れていく」と話しました。業務アプリの多くはデータベースとビジネスロジックの組み合わせで、そのロジックはAIエージェントに移っていく、という理屈です（[Windows Central](https://www.windowscentral.com/microsoft/hey-why-do-i-need-excel-microsoft-ceo-satya-nadella-foresees-a-disruptive-agentic-ai-era-that-could-aggressively-collapse-saas-apps)）
-- 2026年の1月中旬から2月中旬にかけて、ソフトウェア企業の株価が大きく下がり、およそ1兆ドルの時価総額が消えました。「SaaSpocalypse（SaaSの終末）」と呼ばれています。SaaSを置き換えうるものとして名前が挙がった一つが、Claude Codeでした（[TechCrunch](https://techcrunch.com/2026/03/01/saas-in-saas-out-heres-whats-driving-the-saaspocalypse/)）
+- 2026年2月上旬、ソフトウェア関連の株が一斉に売られ、1兆ドル近い時価総額が消えました。「SaaSpocalypse（SaaSの終末）」と呼ばれています。SaaSを置き換えうるものとして名前が挙がった一つが、Claude Codeでした（[TechCrunch](https://techcrunch.com/2026/03/01/saas-in-saas-out-heres-whats-driving-the-saaspocalypse/)）
 - 「バイブコーディング」は、イギリスのCollins辞典が選ぶ2025年の「今年の単語」になりました（[Euronews](https://www.euronews.com/2025/11/06/vibe-coding-named-word-of-the-year-by-collins-dictionary)）
 
 :::details SaaS・バイブコーディングとは？
@@ -94,7 +94,7 @@ flowchart TB
 
 1. **QAが、自社専用のテスト管理ツールをバイブコーディングで作る。** 汎用ツールに自分たちのやり方を合わせる時代が終わり、ツールのほうを自分たちのやり方に合わせるようになります
 2. **品質データの持ち主がQAになる。** データがSaaSの外に出てくるので、不具合、テスト結果、問い合わせを自由に混ぜて分析できます。混ぜてみて初めて見える問題が出てきます
-3. **ツールが自社のデータ構造を知っているので、作業がAIに寄っていく。** テストケースの作成、実行結果の記録、集計がAIに任せられるようになります。手でテストを回すことが主な仕事だったテスターの役割は、どんどん小さくなります
+3. **ツールが自社のデータ構造を知っているので、作業がAIに寄っていく。** テストケースの作成、実行結果の記録、集計がAIに任せられるようになります。手でテストを回すことが主な仕事だったテスターは、別の仕事に移っていきます
 4. **余った手で、QAが開発の領域に入っていく。** テスターは自動テストを組み、ダッシュボードを見て「次はどこをテストすべきか」を分析するようになります。テストを「やる」人から、テストを「決める」人に変わります
 
 ### 外れるとしたら
@@ -107,7 +107,7 @@ flowchart TB
 ADR（Architecture Decision Record）は、設計上の判断を1件ずつ記録する文書です。「何を決めたか」だけでなく、「なぜそう決めたか」「ほかにどんな選択肢があったか」も残します。後から来た人が、過去の判断の理由をたどれるようにするためのものです。
 :::
 
-世の中の側にも反対の見方があります。SaaSpocalypseのさなかでも、Gartnerは2026年の世界のソフトウェア支出が14.7%伸びると予測していました（[TechCrunch](https://techcrunch.com/2026/03/01/saas-in-saas-out-heres-whats-driving-the-saaspocalypse/)）。「SaaSは死なず、形を変えるだけ」という可能性も十分あります。
+世の中の側にも反対の見方があります。SaaSpocalypseのさなかの2026年2月3日にも、Gartnerは2026年の世界のソフトウェア支出が14.7%伸びると予測していました（[Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-02-03-gartner-forecasts-worldwide-it-spending-to-grow-10-point-8-percent-in-2026-totaling-6-point-15-trillion-dollars)）。「SaaSは死なず、形を変えるだけ」という可能性も十分あります。
 
 保守の心配は、妄想2につながります。
 
@@ -162,8 +162,8 @@ Claude Codeに「この作業はこの手順でやる」と覚えさせておく
 
 ### 世の中の動き
 
-- 品質保証の業界調査「World Quality Report」の最新版（2025-26年版、23か国・2,000人の経営層が回答）によると、生成AIで生産性が上がったと答えた組織は約30%で、平均の向上幅は19%でした。効いているのは主に、テストの生成の速さ、自動化、カバレッジ（テストで確認できた範囲）の広さです（[Capgemini](https://www.capgemini.com/resources/world-quality-report-2025)）
-- 一方で、生成AIを組織全体で使いこなせている会社は約15%にとどまっています。ケースを作るところはAIに任せられ始めた。でも、それをどう使うかを決める仕事は、まだ人の側に残っています
+- 品質保証の業界調査「World Quality Report」の最新版（2025-26年版、世界の経営層2,000人以上が回答）によると、品質保証の現場で生成AIを試している、または使っている組織は9割近くに上ります。生産性の向上幅は平均19%でした（[IT Brief UK](https://itbrief.co.uk/story/genai-adoption-in-quality-engineering-grows-but-scaling-lags)）
+- 一方で、3組織に1つは「目に見える改善はほとんどない」と答えています。全社に展開できたのは、取り組んでいる組織のうち15%だけです。ケースを作るところはAIに任せられ始めた。でも、それをどう使うかを決める仕事は、まだ人の側に残っています
 
 ### 妄想の連鎖
 
@@ -191,9 +191,9 @@ QAの体制を組み直すとき、いちばん欲しかったのは、テスト
 
 ### 世の中の動き
 
-- スタンフォード大学のデジタル経済研究所の調査では、AIの影響を受けやすい職種で、22〜25歳の若手の雇用が相対的に13%減っていました。ソフトウェア開発者はその代表例です（[Stanford Digital Economy Lab](https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine/)）
-- 減っているのは、AIが仕事を**置き換える**使われ方をしている領域でした。AIが人を**補助する**使われ方の領域では、目立った変化はありませんでした。決められた作業をこなす仕事から、先に影響が出ています
-- 2026年2月の続報では、この若手の雇用の落ち込みは金利の変化では説明しきれない、と結論づけています。差は2025年10月時点で約16%まで広がっていました（[Stanford Digital Economy Lab](https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-recent-drivers-of-employment-changes-for-young-workers)）
+- スタンフォード大学のデジタル経済研究所が2026年8月に改訂した調査では、AIの影響を受けやすい職種で働く22〜25歳の雇用が、影響を受けにくい職種の同世代と比べて約19%低くなっていました（[Stanford Digital Economy Lab](https://digitaleconomy.stanford.edu/news/canariesaug26/)）
+- 減っているのは、AIが人の作業を**自動化する**使われ方をしている職種でした。AIが人を**補う**使われ方の職種では、雇用は横ばいか、むしろ増えていました。決められた作業をこなす仕事から、先に影響が出ています
+- 同じ研究所は2026年2月、若手のソフトウェア開発者の雇用の落ち込みについて、金利の変化では説明しきれないという分析も出しています（[Stanford Digital Economy Lab](https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-recent-drivers-of-employment-changes-for-young-workers)）
 
 ### 妄想の連鎖
 
@@ -224,12 +224,13 @@ QAの体制を組み直すとき、いちばん欲しかったのは、テスト
 ### 世の中の動き
 
 - GoogleのDORA（DevOps Research and Assessment）チームが2026年に出した、AI活用の投資対効果のレポートは、AIを「増幅器」と表現しています。土台がしっかりしたチームはより強く、問題を抱えたチームはその問題がより大きくなる、という意味です（[InfoQ](https://www.infoq.com/news/2026/05/dora-roi-ai-assisted-dev-report/)）
-- AIを入れると、一時的に生産性が落ちる時期があります。原因の一つとして挙げられているのが、AIが書いたコードをレビューする手間で、レポートでは「検証税（verification tax）」と呼ばれています。テストや変更承認など、後ろの工程のプロセスを作り直す必要も指摘されています
+- AIを入れると、一時的に生産性が落ちる時期があります。原因の一つとして挙げられているのが、AIが書いたコードをレビューする手間で、レポートでは「検証税（verification tax）」と呼ばれています。増えたコードの量に、テストや変更承認といった後ろの工程が合わせきれていないことも、原因に挙げられています
 - 効果を出すための投資先として勧められているのは、自動テスト、CI（継続的インテグレーション）、小さな単位で進めることです。品質の仕事そのものです
 - 開発のスピードがAIで上がるほど、QAが後ろで待っていては間に合わなくなります
 
-:::details PBI・リファインメント・PRとは？
+:::details PBI・スプリント・リファインメント・PRとは？
 - **PBI（Product Backlog Item）** は、スクラム開発でこれから作る機能や改修の1単位です。「チケット」と読み替えても大きくは外れません
+- **スプリント** は、スクラム開発での1〜2週間ほどの開発の区切りです
 - **リファインメント** は、次に取り組むPBIの中身を開発チームで詰める場です
 - **PR（Pull Request）** は、GitHubでコードの変更をレビューしてもらうための仕組みです
 :::
@@ -260,14 +261,14 @@ https://zenn.dev/bitkey_dev/articles/ai-agent-virtual-qe-team
 ### 世の中の動き
 
 - Stack Overflowの2026年の開発者調査では、回答者の73%がコーディングアシスタントやAIエージェントを毎日使っていました（[Stack Overflow Developer Survey 2026](https://survey.stackoverflow.co/2026/ai)）
-- 一方で、信頼のしかたには条件が付いています。いちばん多かったのは「答えを簡単に確かめられるときは信頼する」で48%でした。重要な判断ではない仕事なら大体任せられる、という人は16%にとどまっています
+- 一方で、信頼のしかたには条件が付いています。48%は「答えを簡単に確かめられるときは信頼する」と答えています。重要な業務判断ではない仕事の大半を任せられる、という人は16%にとどまっています
 - 毎日使っていても、確かめられないものは任せない。AIの出力を確かめる仕事は、なくなるどころか毎日発生しています
 
 ### 妄想の連鎖
 
 1. **QAチームの人数で、品質を語れなくなる。** 「QAが何人いるか」は、品質の高さとあまり関係なくなります
 2. **会議は減り、ドキュメントとダッシュボードで回る。** 状況の報告はAIがまとめてくれるので、人が集まるのは判断が必要なときだけになります
-3. **QAの価値は「テストした件数」ではなく「止めた件数」で測られる。** 実行の件数はAIでいくらでも増やせます。人の価値として残るのは、リリースを止める判断や、仕様の段階で問題を見つけた件数です
+3. **QAの価値は「テストした件数」ではなく「防いだ件数」で測られる。** 実行の件数はAIでいくらでも増やせます。人の価値として残るのは、リリース前に問題を防いだ判断や、仕様の段階で問題を見つけた件数です
 
 ### 外れるとしたら
 
@@ -306,7 +307,7 @@ AIの判断を誰が保証するのか、という問題です。AIが「問題�
 ### 世の中の動き
 
 - GitHubは2025年9月、仕様駆動開発（Spec-Driven Development）のためのツールキット「Spec Kit」をオープンソースで公開しました。仕様を書いて棚にしまうのではなく、仕様からAIが計画とタスクを作り、実装まで進める考え方です（[GitHub Blog](https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/)）。2026年には、バイブコーディングの行き当たりばったりへの対抗策として広がっています（[Visual Studio Magazine](https://visualstudiomagazine.com/articles/2026/05/12/github-spec-kit-takes-off-as-antidote-to-piecemeal-vibe-coding.aspx)）
-- AWSが2025年11月に一般提供を始めた開発環境「Kiro」も、仕様駆動を打ち出しています。ユーザーストーリーと受け入れ基準を書き、設計を書き、タスクに分ける。この3段階を踏んでから、AIが実装します（[Kiro](https://kiro.dev/blog/general-availability/)）
+- AWSが2025年11月に一般提供を始めた開発環境「Kiro」も、仕様駆動を打ち出しています（[Kiro](https://kiro.dev/blog/general-availability/)）。ユーザーストーリーと受け入れ基準を書き、設計を書き、タスクに分ける。この3段階を踏んでから、AIが実装します（[Kiro Docs](https://kiro.dev/docs/specs/)）
 - 要件、設計、実装の順に進める。どこかで見た流れです
 
 ### 妄想の連鎖
@@ -345,7 +346,7 @@ https://zenn.dev/bitkey_dev/articles/ai-era-surviving-roles
 
 - **妄想1の外れ方**：自作のテスト管理ツールを、作った本人以外も直せる状態にできるか
 - **妄想4の外れ方**：騒げる人を、外から探すのではなくチームの中で育てられるか
-- **妄想6の連鎖3**：「止めた件数」を、ちゃんと数字として取れるか
+- **妄想6の連鎖3**：「防いだ件数」を、ちゃんと数字として取れるか
 - **最後の妄想**：1人とAIで何役も回すやり方が、自分以外のチームにも広がるか
 
 来年の今ごろ、答え合わせの記事を書きます。全部外れていたら、笑ってください。
