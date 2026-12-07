@@ -9,7 +9,6 @@ Zenn未公開の記事。公開時に `articles/` へ移動する。
 | [claude-code-skill-design.md](claude-code-skill-design.md) | **Claude Codeスキル自作の全技法** | 2026-09-18 |
 | [claude-revive-test-plan.md](claude-revive-test-plan.md) | **30ページのコピペ計画書、Claude Codeで5ページにした** | 2026-10-27 |
 | [claude-test-strategy-zero.md](claude-test-strategy-zero.md) | **テスト戦略をClaude Codeと30分で作った話** | 2026-10-27 |
-| [advent-2026-qa-future.md](advent-2026-qa-future.md) | **AIが来た。ソフトウェアQAはどこへ行く？6つの妄想**（アドカレ2026 12/7） | 2026-12-04 |
 | [advent-2026-qa-org-rebuild.md](advent-2026-qa-org-rebuild.md) | 説得をやめて、QAチームの形を変えた1年（アドカレ2026 12/7 旧案） | 2026-11-24 |
 
 ## 下書き・ネタ
